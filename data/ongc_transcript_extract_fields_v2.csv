@@ -1,0 +1,44 @@
+Field,Description
+company,Company name (string).
+reporting_period,"Quarter/fiscal period string, e.g., 'Q1 FY26'."
+call_date,Date of the earnings call (YYYY-MM-DD).
+pat_standalone_qtr_cr,"Standalone net profit (PAT) for the quarter, in ₹ crore (number)."
+statutory_levies_qtr_cr,"Statutory levies for the quarter, in ₹ crore (number)."
+opex_qtr_cr,"Operating expenses for the quarter, in ₹ crore (number)."
+ddi_qtr_cr,"Depletion, Depreciation & Impairment for the quarter, in ₹ crore (number)."
+crude_realisation_usd_per_bbl_qtr,"Average realised crude price this quarter, in USD per barrel (number)."
+avg_selling_price_crude_inr_per_mt_qtr,"Average crude selling price this quarter, in ₹ per metric tonne (number)."
+crude_production_qtr_mmt,"Crude oil production this quarter, in MMT (number)."
+gas_production_qtr_bcm,"Natural gas production this quarter, in BCM (number)."
+crude_revenue_delta_yoy_cr,"YoY change in crude revenue component, in ₹ crore (number; can be negative)."
+value_added_products_revenue_delta_yoy_cr,"YoY change in value-added products revenue, in ₹ crore (number; can be negative)."
+natural_gas_revenue_delta_yoy_cr,"YoY change in natural gas revenue, in ₹ crore (number; can be negative)."
+nwg_revenue_qtr_cr,"Revenue from New Well Gas this quarter, in ₹ crore (number)."
+nwg_incremental_rev_vs_apm_cr,"Incremental revenue of NWG vs APM, in ₹ crore (number)."
+nwg_price_usd_per_mmbtu_qtr,"Price for New Well Gas this quarter, in USD/MMBTU (number)."
+apm_price_usd_per_mmbtu_qtr,"APM price this quarter, in USD/MMBTU (number)."
+pat_consolidated_qtr_cr,"Consolidated PAT for the quarter, in ₹ crore (number)."
+discoveries_count_qtr,Number of new discoveries announced in the quarter (integer).
+discoveries_names,Semicolon-separated discovery names (string).
+discoveries_basins,Semicolon-separated basin/region names for discoveries (string).
+kg_oil_current_bpd,"Current oil production from KG basin, barrels per day (integer)."
+kg_gas_current_mmscmd,"Current gas production from KG basin, in MMSCMD (number)."
+kg_gas_guidance_low_mmscmd,"Guidance (low) for KG gas, in MMSCMD (number)."
+kg_gas_guidance_high_mmscmd,"Guidance (high) for KG gas, in MMSCMD (number)."
+kg_oil_peak_guidance_bpd,"Peak oil production guidance from KG basin, barrels per day (integer)."
+saed_abolished_effective_date,Effective date for SAED abolition (YYYY-MM-DD).
+hpcl_contribution_note,Short text on HPCL contribution or drivers (string).
+opal_ebitda_qtr_cr,"OPaL EBITDA for the quarter, in ₹ crore (number)."
+opal_debt_cr,"OPaL outstanding debt, in ₹ crore (number)."
+opal_utilization_pct,"OPaL plant utilisation, percentage (number)."
+management_commentary_highlights,Key management commentary highlights (string).
+notable_qna_points,Highlights from analyst Q&A (string).
+pat_standalone_yoy_cr,"Standalone PAT for the same quarter last year, in ₹ crore (number)."
+pat_standalone_yoy_change_pct,YoY percentage change in standalone PAT (number).
+crude_realisation_usd_per_bbl_yoy,"Average realised crude price in the same quarter last year, USD/bbl (number)."
+avg_selling_price_crude_inr_per_mt_yoy,"Avg crude selling price in same quarter last year, ₹/MT (number)."
+statutory_levies_yoy_cr,"Statutory levies in the same quarter last year, in ₹ crore (number)."
+opex_yoy_cr,"Operating expenses in the same quarter last year, in ₹ crore (number)."
+ddi_yoy_cr,"Depletion, Depreciation & Impairment in the same quarter last year, in ₹ crore (number)."
+gas_production_yoy_bcm,"Gas production in the same quarter last year, in BCM (number)."
+pat_consolidated_yoy_cr,"Consolidated PAT for the same quarter last year, in ₹ crore (number)."
